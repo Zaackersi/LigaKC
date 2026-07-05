@@ -9,12 +9,20 @@
 body{
     background-color: black;
     height: 100vh;
+   
+}
 
+header{
+    background-image: url(img/galaxy\ blue.jpg);
 }
 
 main{
     background-image: url(img/plano\ de\ fundo.png);
+    
 }
+
+.menu-mobile{
+    background-image: url(img/perfeito.webp);}
 
 .interface{
     max-width: 1280px;
@@ -32,8 +40,19 @@ main{
     cursor: pointer;
     transition: .2s;
 
+
 }
 
+h1.titulo{
+    color: #ffffff;
+    font-size: 38px;
+    text-align: center;
+
+}
+
+h1.titulo span{
+    color: #0bebeb;
+}
 h2.titulo{
     color: #ffffff;
     font-size: 38px;
@@ -42,7 +61,17 @@ h2.titulo{
 }
 
 h2.titulo span{
-    color: #0bebeb;
+    color: #ebe70b;
+}
+
+h3.titulo{
+    color: #ffffff;
+    font-size: 38px;
+    text-align: center;
+
+}
+h3.titulo span{
+    color: #eb0b0b;
 }
 
 button:hover,form .btn-enviar input:hover{
@@ -63,12 +92,14 @@ header>.interface{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    
 }
 
 header a{
     color: rgb(255, 255, 255);
     text-decoration: none;
     display: inline-block
+
 }
 header a:hover{
     color: #00ffff;
@@ -120,11 +151,12 @@ header nav.menu-desktop ul li{
 }
 
 .menu-mobile nav ul a{
-    color: rgb(6, 235, 252);
+    color: rgb(255, 255, 255);
     font-size: 23px;
     font-weight: 300;
     padding: 20px 60%;
     display: block;
+    background-color: #00000071;
 
 }
 
@@ -156,126 +188,43 @@ display: none;
 
 }
 
-
-
-
-
-
-
-/*estilo do topo*/
-section.topo-de-tudo{
-    padding: 40px 4%;
-
-}
-
-section.topo-de-tudo.flex{
-    align-items: center;
-    justify-content: center;
-    gap: 90px;
-}
-
-.topo-de-tudo h1{
-    color: #ffffff;
-    font-size: 42px;
-    line-height: 40px;
-}
-
-.topo-de-tudo .txt-topo h1 span{
-    color: #0bebeb;
-}
-
-.topo-de-tudo .txt-topo p{
-    color: #ffffff;
-    margin: 40px 0;
-}
-
-.topo-de-tudo .img-topo img{
-    position: relative;
-    animation: flutuar 2s ease-in-out infinite alternate ;
-}
-
-
-@keyframes flutuar{
-    0%{
-        top: 0;
-    }
-    100%{
-        top: 30px;
-    }
-}
-
-/*estilo torneios*/
-section.torneios{
-    padding: 40px 4%;
-}
-
-section.torneios .flex{
-    gap: 60px;
-}
-
-.torneios .torneios-box{
-    color: #fff;
-    padding: 40px;
-    border-radius: 20px;
-    margin-top: 45px;
-    transition: .2s;
-}
-
-.torneios .torneios-box:hover{
-    transform: scale(1.05);
-    box-shadow: 0 0 12px #06f3f388;
-
-}
-
-.torneios .torneios-box h3{
-    font-size: 22px;
-    margin: 15px 0;
-}
-
-/*estilo do sobre*/
-section.sobre{
-    padding: 70px 4%;
-
-}
-
-section.sobre .flex{
-    align-items: center;
-    gap: 60px;
-}
-
-section.sobre .txt-sobre{
- color: #fff;
-
-}
-
-section.sobre .txt-sobre h2{
-    font-size: 40px;
-    margin-bottom: 30px;
-}
-
-section.sobre .txt-sobre h2 span{
-    color: #0bebeb;
-}
-
-section.sobre .txt-sobre p{
-    margin: 40px 0;
-    text-align: justify;
-    font-size: 20px;
-}
-
-.btn-social button{
+.btn-socialza button{
     width: 60px;
     height: 60px;
     border-radius: 50%;
     border: none;
-    background-color: #0bebeb;
+    background-color: #00ffff;
     font-size: 22px;
     cursor: pointer;
     margin: 0 5px;
     transition: .2s;
-
+  
 }
 
+.btn-socialho button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ebe70b;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+  
+}
+.btn-socialha button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #eb0b0b;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+  
+}
 /*ESTILO DO PORTIFOLIO*/
 section.portifolio{
     padding: 80px 4%;
@@ -322,91 +271,6 @@ section.portifolio .flex{
     opacity: 1;
 }
 
-/*ESTILO DO FORMULARIO*/
-
-section.formulario{
-    padding: 80px 4%;
-    
-}
-
-form{
-    max-width: 500px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 30px;
-
-}
-
-form input,form textarea{
-    width: 100%;
-    background-color: rgba(9, 175, 187, 0.212);
-    border: 0;
-    outline: 0;
-    padding: 20px 15px;
-    border-radius: 15px;
-    color: #fff;
-    font-size: 18px;
-    
-}
-
-form input::placeholder{
-    color: #0bebeb;
-}
-
-form textarea{
-    resize: none;
-    max-height: 500px;
-}
-
-form .btn-enviar{
-    margin-top: 10px;
-    text-align: center;
-}
-
-form .btn-enviar input{
-    width: 120px;
-    background-color: #0bebeb;
-    color: black;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .2s;
-}
-
-/*estilo rodapazinho*/
-
-footer{
-    padding: 30px 4%;
-    box-shadow: 0 0 40px 10px #0bebeb41;
-}
-
-footer .flex{
-    justify-content: space-between;
-
-}
-
-footer .linefooter{
-    padding: 20px 0;
-}
-
-.borda{
-    border-top: 2px solid #0bebeb;
-}
-
-footer .linefooter p i{
-    color: #0bebeb;
-    font-size: 22px;
-
-
-}
-
-footer .linefooter p a{
-    color: white;
-    text-decoration: none;
-    
-}
 
 @media screen and (max-width: 1020px){
 /*CLASSES GERAIS*/

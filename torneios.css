@@ -11,6 +11,12 @@ body{
     height: 100vh;
 
 }
+header{
+    background-image: url(img/galaxy\ blue.jpg)
+}
+.menu-mobile{
+    background-image: url(img/perfeito.webp);}
+   
 
 main{
     background-image: url(img/plano\ de\ fundo.png);
@@ -120,11 +126,12 @@ header nav.menu-desktop ul li{
 }
 
 .menu-mobile nav ul a{
-    color: rgb(6, 235, 252);
+    color: rgb(255, 255, 255);
     font-size: 23px;
     font-weight: 300;
     padding: 20px 60%;
     display: block;
+    background-color: #00000071;
 
 }
 
@@ -206,7 +213,7 @@ section.topo-de-tudo.flex{
 
 /*estilo torneios*/
 section.torneios{
-    padding: 40px 4%;
+    padding: 40px 8%;
 }
 
 section.torneios .flex{
@@ -219,6 +226,15 @@ section.torneios .flex{
     border-radius: 20px;
     margin-top: 45px;
     transition: .2s;
+    
+}
+.torneios .torneios-box{
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 45px;
+    transition: .2s;
+    background-color: #00000044;
 }
 
 .torneios .torneios-box:hover{
